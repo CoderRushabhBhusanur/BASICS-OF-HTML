@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ordered List Types</title>
+</head>
+<body>
+
+  <!-- Type 'a' (lowercase letters) -->
+  <ol type="a">
+    <li>Item A</li>
+    <li>Item B</li>
+    <li>Item C</li>
+  </ol>
+
+  <!-- Type 'b' - not directly supported, same as type 'a' with start="2" -->
+  <ol type="a" start="2">
+    <li>Item B</li>
+    <li>Item C</li>
+    <li>Item D</li>
+  </ol>
+
+  <!-- Type 'c' - type 'a' with start="3" -->
+  <ol type="a" start="3">
+    <li>Item C</li>
+    <li>Item D</li>
+    <li>Item E</li>
+  </ol>
+
+  <!-- Type 'I' (uppercase Roman numerals) -->
+  <ol type="I">
+    <li>Item I</li>
+    <li>Item II</li>
+    <li>Item III</li>
+  </ol>
+
+  <!-- Type 'II' - type 'I' with start="2" -->
+  <ol type="I" start="2">
+    <li>Item II</li>
+    <li>Item III</li>
+    <li>Item IV</li>
+  </ol>
+
+  <!-- Type 'i' (lowercase Roman numerals) -->
+  <ol type="i">
+    <li>Item i</li>
+    <li>Item ii</li>
+    <li>Item iii</li>
+  </ol>
+
+  <!-- Type 'ii' - type 'i' with start="2" -->
+  <ol type="i" start="2">
+    <li>Item ii</li>
+    <li>Item iii</li>
+    <li>Item iv</li>
+  </ol>
+
+  <!-- Type 'iii' - type 'i' with start="3" -->
+  <ol type="i" start="3">
+    <li>Item iii</li>
+    <li>Item iv</li>
+    <li>Item v</li>
+  </ol>
+
+</body>
+</html>
